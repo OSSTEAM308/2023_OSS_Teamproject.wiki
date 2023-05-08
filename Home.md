@@ -4,5 +4,3 @@ Welcome to the 2023_OSS_Teamproject wiki!
 
 목차
 0. <a href=https://github.com/OSSTEAM308/2023_OSS_Teamproject/wiki/Home/>Home</a>
-
-https://github.com/OSSTEAM308/2023_OSS_Teamproject/wiki/_new
