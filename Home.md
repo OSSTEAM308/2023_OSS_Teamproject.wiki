@@ -1,14 +1,13 @@
-Welcome to the 2023_OSS_Teamproject wiki!
+### **Welcome to the 2023_OSS_Teamproject wiki!**
 
 ![image](https://user-images.githubusercontent.com/126431882/236813899-379b5916-a5e6-469a-9703-97ac5ba57304.png)
 
-
-깔끔한 도서관 관리용 프로그램 !!
+## 몇번의 터치로 편리하게 이용해보세요! <br>
 
 ----------------------------------------------------------------------------------
 
-**목차**
-0. [Home](https://github.com/OSSTEAM308/2023_OSS_Teamproject/wiki/Home/)
+## 목차 
+**0.** [Home](https://github.com/OSSTEAM308/2023_OSS_Teamproject/wiki/Home/)
 
 **1. 서비스**
    * [서비스 상세](https://github.com/OSSTEAM308/2023_OSS_Teamproject/wiki/1.-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%83%81%EC%84%B8)
