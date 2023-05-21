@@ -1,6 +1,7 @@
 Welcome to the 2023_OSS_Teamproject wiki!
 
 ![image](https://user-images.githubusercontent.com/126431882/236813899-379b5916-a5e6-469a-9703-97ac5ba57304.png)
+
 깔끔한 도서관 관리용 프로그램 !!
 
 목차
