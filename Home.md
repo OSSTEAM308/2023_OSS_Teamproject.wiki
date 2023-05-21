@@ -1,6 +1,6 @@
  **Welcome to the 2023_OSS_Teamproject wiki!**
 
-             ![image](https://user-images.githubusercontent.com/126431882/236813899-379b5916-a5e6-469a-9703-97ac5ba57304.png)
+![image](https://user-images.githubusercontent.com/126431882/236813899-379b5916-a5e6-469a-9703-97ac5ba57304.png)
 
 ## 몇번의 터치로 편리하게 이용해보세요! <br>
 
