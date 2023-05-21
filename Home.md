@@ -19,7 +19,9 @@
    * [협업 컨벤션](https://github.com/OSSTEAM308/2023_OSS_Teamproject/wiki/%ED%98%91%EC%97%85-%EC%BB%A8%EB%B2%A4%EC%85%98)
    * [프로젝트 참여자](https://github.com/OSSTEAM308/2023_OSS_Teamproject/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B0%B8%EC%97%AC%EC%9E%90)
 
-**3. [회고]**(https://github.com/OSSTEAM308/2023_OSS_Teamproject/wiki/%ED%9A%8C%EA%B3%A0)
+**3. 회고**
+
+   * [회고](https://github.com/OSSTEAM308/2023_OSS_Teamproject/wiki/%ED%9A%8C%EA%B3%A0)
 
 
 
